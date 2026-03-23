@@ -1,0 +1,6 @@
+SMILES,quantum_similarity
+Nc1ncnc2n(ccc12)C3OC(CO)C(O)C3O ,0.7861328125
+OCC1OC(C(O)C1O)n2cnc3c(O)ncnc23,0.7412109375
+FC(F)(F)c1ccccc1,0.9599609375
+Oc1ccc(cc1)N(=O)=O,0.7890625
+Clc1ccc(cc1)N(=O)=O,0.7626953125
